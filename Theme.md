@@ -30,7 +30,8 @@ The once peaceful temple is now being overwhelmed by monsters, their traps and s
 ### * What rooms do this area normally contain? 
 Rooms of prayer or worship, hallways, libraries, an atrium, bedrooms for priests or those who wish to stay, lobbies, rooms with statues monuments and glass windows.
 
-### * Where is the toilet? (Links to an external site.)
+### * Where is the toilet?
+In a literal sense, the toilet in this location can be nearby places where most people would congregate, such as next to a prayer room or a bedroom.
 
 ### * How do people interact with this location before the player arrives?
 People use this location as a place to pray, socialize with others, and have moments of peace whether meditating somewhere in a room full of benches or having a walk in the outside atrium.
