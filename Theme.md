@@ -6,10 +6,10 @@ Before starting on creating and editing the map in Trenchbroom, which is the lev
 I'll be answering questions from the site Dungeon World to help get my creativity flowing and decide what the level will be about.
 
 ### * Where is this place in the world?
-This will take place somewhere in Europe in a church like temple.
+This will take place somewhere in Europe in an ancient sacred temple.
 
 ### * What happened here recently?
-A lavish sacred temple has been breached by a horde of monsters and their underlings.
+An ancient lavish sacred temple has been breached by a horde of monsters and their underlings.
 
 ### * What is about to happen?
 Monsters are using the sacred temple in order to summon their leader from the underworld. The player is here to put a stop to it and cleanse the temple.
@@ -28,7 +28,15 @@ The once peaceful temple is now being overwhelmed by monsters, their traps and s
 
 ## Questions to Answer - From Level Design For Combat by Max Pears
 ### * What rooms do this area normally contain? 
+Rooms of prayer or worship, hallways, libraries, an atrium, bedrooms for priests or those who wish to stay, lobbies, rooms with statues monuments and glass windows.
+
 ### * Where is the toilet? (Links to an external site.)
+
 ### * How do people interact with this location before the player arrives?
+People use this location as a place to pray, socialize with others, and have moments of peace whether meditating somewhere in a room full of benches or having a walk in the outside atrium.
+
 ### * How does it connect to other spaces? 
-### * What is its architectural style? 
+Spaces are connected via archways, doors, or hallways.
+
+### * What is its architectural style?
+It is in the style of both a church and a temple with archways, pillars, domes, large rooms, stained glass windows, stonework and masonry.
