@@ -1,0 +1,2 @@
+## Overview
+Before starting on creating and editing the map in Trenchbroom, which is the level editing software I will be using, I had to think up just what exactly am I making. To do this, I started to explore online to find textures to help me figure out a theme to use as well as possible textures that will be implemented in the level's design.
