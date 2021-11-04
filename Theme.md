@@ -12,3 +12,10 @@ I'll be answering questions from the site Dungeon World to help get my creativit
 ### * What here is powerful or valuable?
 ### * Who’s really in control here?
 ### * What here is not what it appears to be?
+
+## Questions to Answer - From Level Design For Combat by Max Pears
+### * What rooms do this area normally contain? 
+### * Where is the toilet? (Links to an external site.)
+### * How do people interact with this location before the player arrives?
+### * How does it connect to other spaces? 
+### * What is its architectural style? 
