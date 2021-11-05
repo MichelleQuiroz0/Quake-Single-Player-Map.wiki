@@ -41,3 +41,8 @@ Spaces are connected via archways, doors, or hallways.
 
 ### * What is its architectural style?
 It is in the style of both a church and a temple with archways, pillars, domes, large rooms, stained glass windows, stonework and masonry.
+
+
+## Custom Wad (Made up of a collection of chosen textures that will be used for the level)
+
+![](https://github.com/MichelleQuiroz0/Quake-Single-Player-Map/blob/main/Images/CustomWad.png)
