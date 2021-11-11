@@ -7,7 +7,7 @@ I have taken some time to conjure up some ideas for rooms that will fit in with 
 # Level Areas
 
 ## 1. Temple Foyer
-
+The entrance to the ancient temple. This is a large open room filled with statues, basins, and lounging furniture for travelers and pilgrims to rest on after a long journey. 
 ### Narrative
 
 ### Gameplay
