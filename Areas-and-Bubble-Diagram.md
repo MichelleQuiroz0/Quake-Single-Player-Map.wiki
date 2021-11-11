@@ -12,7 +12,7 @@ I have taken some time to conjure up some ideas for rooms that will fit in with 
 The entrance to the ancient temple. This is a large open room filled with statues, basins, and lounging furniture for travelers and pilgrims to rest on after a long journey. 
 
 ### Gameplay
-
+This area will be relatively safe in its beginning space, but the further the player moves through the foyer, they will find a straggling Knight who will give chase. 
 
 ## 2. Prayer Hall
 
@@ -20,6 +20,9 @@ The entrance to the ancient temple. This is a large open room filled with statue
 A large hall dedicated to providing a place of sanctuary and peace in moments of reflection and prayer. This hall contains stained glass windows, archways, benches, and torches that light up the path.
 
 ### Gameplay
+The first time they traverse through the hall, the player will encounter two more Knights and a Scrag that will shoot from afar.
+The Arches will provide some cover as the player weaves through them to get at the enemy from multiple sides.
+The second time the player reaches the hall again after going through the Resting Chambers, there will be three Knights and a Scrag.
 
 ## 3. Resting Chambers
 
@@ -27,6 +30,7 @@ A large hall dedicated to providing a place of sanctuary and peace in moments of
 This is where the servants of the temple come to rest. Whether they are priests, clergymen, knights who guard the temple, or those in need of shelter, anyone is free to rest in one of the small rooms.
 
 ### Gameplay
+These corridors will be smaller, so the player will face three knights. Each in a separate chamber. As they reach the priest's chamber, they will face a Scrag. After defeating it, they can find a silver key.
 
 ## 4. Grand Library 
 
@@ -34,6 +38,7 @@ This is where the servants of the temple come to rest. Whether they are priests,
 The library is a trove of various novels of fiction and nonfiction donated by society and followers of the temple. The Library also contains scriptures and a press dedicated to publishing religious texts. There are multiple shelves, tables and areas for people to come and read books from various eras and authors.
 
 ### Gameplay
+The shelves and tables will provide their own pathways and means of cover. Here, the player will be introduced to a single Spawn. Then the player will be funneled into another Spawn. The player must reach a button that triggers the opening of the Garden.
 
 ## 5. Garden of Eden
 
@@ -41,6 +46,7 @@ The library is a trove of various novels of fiction and nonfiction donated by so
 A room meant to show appreciation of nature as well as a memento of humankind roots when they were not full of sin. The garden is a place of lush green grass and a pond of water that some say may hide a secret vault.
 
 ### Gameplay
+Here the player will fight against four Spawns. There will be a nearby grenade launcher to help but the player must reach it above a fountain. The Player will funnel into a small maze filled with two Spawns and two Knights and they will reach a door that needs a silver key. 
 
 ## 6. Chapel of Worship
 
