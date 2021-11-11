@@ -17,35 +17,40 @@ The entrance to the ancient temple. This is a large open room filled with statue
 ## 2. Prayer Hall
 
 ### Narrative
+A large hall dedicated to providing a place of sanctuary and peace in moments of reflection and prayer. This hall contains stained glass windows, archways, benches, and torches that light up the path.
 
 ### Gameplay
 
 ## 3. Resting Chambers
 
 ### Narrative
+This is where the servants of the temple come to rest. Whether they are priests, clergymen, knights who guard the temple, or those in need of shelter, anyone is free to rest in one of the small rooms.
 
 ### Gameplay
 
 ## 4. Grand Library 
 
 ### Narrative
+The library is a trove of various novels of fiction and nonfiction donated by society and followers of the temple. The Library also contains scriptures and a press dedicated to publishing religious texts. There are multiple shelves, tables and areas for people to come and read books from various eras and authors.
 
 ### Gameplay
 
 ## 5. Garden of Eden
 
 ### Narrative
+A room meant to show appreciation of nature as well as a memento of humankind roots when they were not full of sin. The garden is a place of lush green grass and a pond of water that some say may hide a secret vault.
 
 ### Gameplay
 
 ## 6. Chapel of Worship
 
 ### Narrative
-
+The room where most congregate to worship the god and hear the daily scriptures from the holy book. This room contains the widest stained glass windows and has benches facing an altar where the priest speaks to them. 
 ### Gameplay
 
 ## 7. Crypt of the Silent
 
 ### Narrative
+An underground tomb where people of the temple have buried the dead so they may be closer to their God. This Crypt however, has been corrupted by the monsters that invade the temple. Turning it into a place of blood rituals and sacrifice. This is where the monsters wish to summon their lord.
 
 ### Gameplay
