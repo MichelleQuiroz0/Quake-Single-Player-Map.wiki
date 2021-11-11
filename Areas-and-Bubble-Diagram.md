@@ -61,3 +61,5 @@ As the player opens the Chapel doors, they are met with the Fiend enemy who lung
 An underground tomb where people of the temple have buried the dead so they may be closer to their God. This Crypt however, has been corrupted by the monsters that invade the temple. Turning it into a place of blood rituals and sacrifice. This is where the monsters wish to summon their lord.
 
 ### Gameplay
+
+The Player will go through the tombs and corridors of the crypt, facing against 4 Knights. The player will reach an open space where they will then see Three Scrags and a Fiend. 
