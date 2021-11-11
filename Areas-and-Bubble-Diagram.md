@@ -53,6 +53,7 @@ Here the player will fight against four Spawns. There will be a nearby grenade l
 ### Narrative
 The room where most congregate to worship the god and hear the daily scriptures from the holy book. This room contains the widest stained glass windows and has benches facing an altar where the priest speaks to them. 
 ### Gameplay
+As the player opens the Chapel doors, they are met with the Fiend enemy who lunges at them. The Player can use the small clearing in front of the door to move around. Once in the Chapel, the Player will fight against two Scrags and three Spawns.
 
 ## 7. Crypt of the Silent
 
