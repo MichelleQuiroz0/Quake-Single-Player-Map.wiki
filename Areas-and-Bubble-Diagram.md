@@ -7,7 +7,45 @@ I have taken some time to conjure up some ideas for rooms that will fit in with 
 # Level Areas
 
 ## 1. Temple Foyer
+
+### Narrative
 The entrance to the ancient temple. This is a large open room filled with statues, basins, and lounging furniture for travelers and pilgrims to rest on after a long journey. 
+
+### Gameplay
+
+
+## 2. Prayer Hall
+
+### Narrative
+
+### Gameplay
+
+## 3. Resting Chambers
+
+### Narrative
+
+### Gameplay
+
+## 4. Grand Library 
+
+### Narrative
+
+### Gameplay
+
+## 5. Garden of Eden
+
+### Narrative
+
+### Gameplay
+
+## 6. Chapel of Worship
+
+### Narrative
+
+### Gameplay
+
+## 7. Crypt of the Silent
+
 ### Narrative
 
 ### Gameplay
