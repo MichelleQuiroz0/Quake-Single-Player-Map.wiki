@@ -3,3 +3,11 @@ I have taken some time to conjure up some ideas for rooms that will fit in with 
 # Bubble Diagram
 
 ![](https://github.com/MichelleQuiroz0/Quake-Single-Player-Map/blob/main/Images/Bubb%3BeDiagram2.drawio.png)
+
+# Level Areas
+
+## 1. Temple Foyer
+
+### Narrative
+
+### Gameplay
