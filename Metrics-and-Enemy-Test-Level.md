@@ -2,11 +2,14 @@ Info about page here!
 
 # Player Character Metrics
 
-Quake units for narrowest path:
+Quake units for narrowest path: 
+80 quake units wide
 
 Width of standard path:
+144 quake units wide
 
 Width of standard doorways: 
+64 quake units wide ( at least for the doorway opening)
 
 Height and width of standard cover:
 
