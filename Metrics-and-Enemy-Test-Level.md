@@ -45,7 +45,7 @@ How long is a short hallway / small room:
 
 How long is a long hallway / big room:
 
-# Enemy Test Metrics
+# Enemy Testing
 
 ## Heavy Enemy: Fiend
 
