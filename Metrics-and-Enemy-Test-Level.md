@@ -2,26 +2,32 @@ Info about page here!
 
 # Player Character Metrics
 
+### All metrics are based on Quake units.
+
 **Quake units for narrowest path:**
-80 quake units wide
+80 units wide
 
 **Width of standard path:**
-144 quake units wide
+144 units wide
 
 **Width of standard doorways:**
-64 quake units wide ( at least for the doorway opening)
+64 units wide ( at least for the doorway opening)
 
 **Height and width of standard cover:**
 
 Height: 40-48 quake units
 
-Width:48 quake units
+Width:48 units
 
-How tall a standard jump up is: 
+**How tall a standard jump up is:** 
 
-How far is a standard jump forward:
+32 units high
 
-How far is a difficult jump forward:
+**How far is a standard jump forward:**
+160 units long
+
+**How far is a difficult jump forward:**
+216 units long
 
 Height of stair steps:
 
