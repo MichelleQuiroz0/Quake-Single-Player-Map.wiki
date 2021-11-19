@@ -46,7 +46,7 @@ The shelves and tables will provide their own pathways and means of cover. Here,
 A room meant to show appreciation of nature as well as a memento of humankind roots when they were not full of sin. The garden is a place of lush green grass and a pond of water that some say may hide a secret vault.
 
 ### Gameplay
-Here the player will fight against four Spawns. There will be a nearby grenade launcher to help but the player must reach it above a fountain. The Player will funnel into a small maze filled with two Spawns and two Knights and they will reach a door that needs a silver key. 
+Here the player will fight against two Scrags and four Spawns lurking around corners of the garden's pathways and broken architecture. There will be a nearby grenade launcher to help but the player must reach it above a fountain. The Player will funnel into a small maze filled with two Spawns and two Knights and they will reach a door that needs a silver key. 
 
 ## 6. Chapel of Worship
 
