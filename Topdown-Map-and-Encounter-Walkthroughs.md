@@ -17,3 +17,11 @@ To figure out the setup of the map's layout, the player's route as well as any e
 ![](https://github.com/MichelleQuiroz0/Quake-Single-Player-Map/blob/main/Images/Cryot%20TopDown-02.jpg)
 
 # Crypt of the Silent Walkthrough
+1. The Player will enter the first room, encountering two knights that will give chase around the coffins in the crypt room. Once defeated the player will continue on towards an unblocked pathway.
+2. The Player will enter the next crypt room and face against two Knights and a Scrag. The player can not continue until these monsters are defeated, so doors will be closed. 
+3, In this larger crypt room, the Player will encounter four knights at once. There are five pieces of props and architecture the player will use for cover, There is also a button nearby that is used to set up an environmental trap that shoots out spikes and damages the Knights when they pass through it.
+4. The Player will enter the largest room of the Crypt area. It is an open space with tombs, coffins, and pillars from arches. Here the Player will fight against two Scrags and a Fiend. Explosives are nearby so the Player can use them to their advantage.
+5. The Player will pass through the bridge but will fall down to a pit of bones below due to the bridge breaking. In the pit are three swarmers, but there are mounds of bones that can be used for cover.
+6. Once the fiends are defeated, teleporters will open up and be available so the Player can return to the first floor.
+7. The Player will be teleported and be on the other side of the broken bridge. Three Fiends will break down walls to enter the area and attack the player. There is plenty of room and cover to use. There are also explosives as well that the player should use to damage the Fiends and make the combat easier.
+8. Once all fiends are defeated, the player will continue towards the door which will be te=he level exit. The level is then finished.
