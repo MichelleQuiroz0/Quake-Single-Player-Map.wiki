@@ -71,6 +71,8 @@ Some cover can hinder the Scrag temporarily if high enough, but the Scrag will t
 ## Melee Enemy: Knight
 
 ## Swarmer Enemy: Spawn
-Spawns are not good at travelling between narrow spaces of architecture or cover. This can be useful in terms of providing a safe space for the player to go through. However, eventually depending on the size of the opening, the Spawn can find a way inside eventually. If space is too narrow the Spawn may move around erratically. 
+Spawns are not good at traveling between narrow spaces of architecture or cover. This can be useful in terms of providing a safe space for the player to go through. However, eventually depending on the size of the opening, the Spawn can find a way inside eventually. If space is too narrow the Spawn may move around erratically. Or it can even trap a Spawn.
 
-Spawns are good at jumping at far away lengths and at jumping atop props. Spawns can jump up nearby architecture to reach a second level that is rather high up in the room. It's best to make some places of cover that contains a room or that is closed off so the Spawn can't slip in. However, there should be some open space and some props for it to jump to accommodate its jumping ability.
+Spawns are good at jumping at far-away lengths and at jumping atop props. Spawns can jump up nearby architecture to reach a second level that is rather high up in the room. It's best to make some places of cover that contain a room or that are closed off so the Spawn can't slip in. However, there should be some open space and some props for it to jump to accommodate its jumping ability.
+
+Explosive crates are useful in taking down a group of Spawns at once. Spike traps are also useful in whittling down its health.
