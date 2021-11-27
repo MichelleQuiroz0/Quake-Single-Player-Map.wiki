@@ -1,4 +1,4 @@
-Info about page here!
+Before creating a grey box of the single-player map, I had to make a couple of test maps to get a feel for how the space would be. These maps measured out the metrics that will be used in the level editor, Trenchbroom. Test maps also help in figuring how enemies behave in various settings and conditions to make use of their attacks and get a better idea of their placements.
 
 # Player Character Metrics
 
