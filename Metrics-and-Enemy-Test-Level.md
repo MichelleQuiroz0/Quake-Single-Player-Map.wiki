@@ -51,6 +51,14 @@ How long is a long hallway / big room:
 
 ## Heavy Enemy: Fiend
 
-The enemy has a melee style of combat but can jump pretty far to pounce on the player. In order to accomodate the speed of the monster as well as its leaping ability, it is best to place this enemy type in an open area, or a bigger room.
+The enemy has a melee style of combat but can jump pretty far to pounce on the player. In order to accommodate the speed of the monster as well as its leaping ability, it is best to place this enemy type in an open area, or a bigger room.
 
-In a narrow space, it's difficult to maneuver around the Fiend due to its large build and how quick it is to strike at the player. However that is if the space is empty. If it contains architecture or props of cover, then there will most likely be a chance the monster can get stuck and won't be able to pass through. This could be an interesting method of escape, but it should not be used if in an actual combat sequence as it would ruin the experience.
+In a narrow space, it's difficult to maneuver around the Fiend due to its large build and how quick it is to strike at the player. However, that is if the space is empty. If it contains architecture or props of cover, then there will most likely be a chance the monster can get stuck and won't be able to pass through. This could be an interesting method of escape, but it should not be used if in an actual combat sequence as it would ruin the experience.
+
+A second level or a higher level of verticality can help the player take shots above the enemy as they won't be able to jump high enough to reach them. They may not even try to jump at all depending on how high the platform is. Cover height can also be useful as the enemy won't be able to jump over it either if high enough.
+
+## Ranged Enemy: Scrag
+
+## Melee Enemy: Knight
+
+## Swarmer Enemy: Spawn
