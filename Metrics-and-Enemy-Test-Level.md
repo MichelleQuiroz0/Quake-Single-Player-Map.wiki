@@ -69,6 +69,11 @@ Scrags do not shoot at each other. They can however group up in threes to attack
 Some cover can hinder the Scrag temporarily if high enough, but the Scrag will try to maneuver through it.
 
 ## Melee Enemy: Knight
+Knights don't have any other attacks besides rushing towards the player and swinging their sword around. So the Knight needs to get close enough to the player to get a hit in.
+
+Knights can be taken down easily in an open space and a space that has cover that can be in the way of their path. A Player can also easily take down Knights at a higher verticality since they can not jump.
+
+Knights however can easily overwhelm a player in a smaller narrower space. So Knights can be useful in hallways or small rooms with smaller props of cover.
 
 ## Swarmer Enemy: Spawn
 Spawns are not good at traveling between narrow spaces of architecture or cover. This can be useful in terms of providing a safe space for the player to go through. However, eventually depending on the size of the opening, the Spawn can find a way inside eventually. If space is too narrow the Spawn may move around erratically. Or it can even trap a Spawn.
