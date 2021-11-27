@@ -58,6 +58,15 @@ In a narrow space, it's difficult to maneuver around the Fiend due to its large 
 A second level or a higher level of verticality can help the player take shots above the enemy as they won't be able to jump high enough to reach them. They may not even try to jump at all depending on how high the platform is. Cover height can also be useful as the enemy won't be able to jump over it either if high enough.
 
 ## Ranged Enemy: Scrag
+This enemy is ranged only, using acidic balls that it shoots at the player. It doesn't care for small spaces or corridors as it would attempt to find any opening to shoot at the player once they are in its range. However, it can get stuck if the space is narrow.
+
+If the player has reached a higher level of verticality, the enemy will fly and follow the player's level and shoot them there. And vice versa if they go down a level. 
+
+If there is a small box of cover that the player can go through, it's easiest to defend against a scrag if there is only one opening. As if the player hides away within the box, the scrag will try to follow them but they will find no way to shoot at the player. With a box of multiple openings, the Scrag will follow the player and use whatever opening that is nearest the player to shoot at them that way. When there is a group of scrags they may each use different openings making it harder for the player to escape or dodge.
+
+Scrags do not shoot at each other. They can however group up in threes to attack the player. They will also surround the player on different sides if one is occupied by another Scrag.
+
+Some cover can hinder the Scrag temporarily if high enough, but the Scrag will try to maneuver through it.
 
 ## Melee Enemy: Knight
 
