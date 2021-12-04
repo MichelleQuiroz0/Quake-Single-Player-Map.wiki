@@ -4,4 +4,4 @@ My process for this was creating the form of each room one at a time. I started 
 
 # Walkthrough
 I created a video showcasing the map and walking through the levels. Feel free to watch it here:
-![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=zf2e3fSn4tU)](https://www.youtube.com/watch?v=zf2e3fSn4tU)
+![YouTube thumbnail(https://yt-embed.herokuapp.com/embed?v=zf2e3fSn4tU)](https://www.youtube.com/watch?v=zf2e3fSn4tU)
