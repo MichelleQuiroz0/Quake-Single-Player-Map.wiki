@@ -45,7 +45,8 @@ How long is a short hallway / small room:
 480 units long
 
 How long is a long hallway / big room:
-720 units long
+Hallway: 720 units long
+Room: !200 units long
 
 # Enemy Testing
 
