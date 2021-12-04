@@ -1,1 +1,1 @@
-To DO
+After coming up with a theme, testing out metrics and enemy behavior it was time to make a basic layout of the level before I started making some gameplay.
