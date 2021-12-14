@@ -6,5 +6,4 @@ The textures I used for the map are from the prototype 1 WAD and the level edito
 
 # Walkthrough
 I created a video showcasing the map and walking through the levels. Feel free to watch it here:
-
-https://yt-embed.herokuapp.com/embed?v=bVMbw0YY-oY
+[![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=bVMbw0YY-oY)](https://www.youtube.com/watch?v=bVMbw0YY-oY)
