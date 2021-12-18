@@ -6,7 +6,7 @@ The base greybox has been set for the single-player map. Now it was time to modi
 I created a custom wad which is a mashup of other wads from texture creators. These Wads are included in the credits section of the wiki here:
 https://github.com/MichelleQuiroz0/Quake-Single-Player-Map/wiki/Credits
 
-The customer WAD is here for download if you wish to inspect its elements:
+The custom WAD is here for download if you wish to inspect its contents. 
 https://github.com/MichelleQuiroz0/Quake-Single-Player-Map/blob/main/customWad.wad
 
 ## **Texture Decisions:** 
@@ -22,3 +22,16 @@ Lighting was done to add enough for the player to view the textures and architec
 
 # In-Game Shots
 
+## Shot One
+![](https://github.com/MichelleQuiroz0/Quake-Single-Player-Map/blob/main/Images/Lighting%26Texture_Shots/Lighting%26Texture_Shot1.png)
+
+## Lighting Decisions: 
+* This is the first room where the player is introduced to the map. I wanted to create large torches and added additional torches to the walls. With this, there are a few areas that are illuminating the room. Particularly the top floor where most light sources are. This creates a point of interest that the player should focus on. 
+* Surrounding pockets of the room are not as important for progression, so they are dimmer than the rest of the room. Such as besides or behind the player once they spawn in the room. 
+* A similar technique from the top level was used on the glass-stained windows. The original texture mainly consisted of red colors so I wanted to simulate light shining through the windows by adding a red-colored light. This may also attract the player's attention to move towards the stairs.
+
+## Texture Decisions:
+* 
+
+## Shot Two
+![](https://github.com/MichelleQuiroz0/Quake-Single-Player-Map/blob/main/Images/Lighting%26Texture_Shots/Lighting%26Texture_Shot2.png)
