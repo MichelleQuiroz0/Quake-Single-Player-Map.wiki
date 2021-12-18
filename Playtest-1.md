@@ -13,3 +13,7 @@ Here are a few snapshots of the results of the playtest form
 ![](https://github.com/MichelleQuiroz0/Quake-Single-Player-Map/blob/main/Images/Playtest%201%20Results/Playtest1_Screenshot3.png)
 
 ## Takeaways
+* **Map Layout** - The layout, the architecture, and props all work well together and invoke the theme. This should be kept up within future iterations.
+* **Gameplay ** - There should be additional encounters and a variety of encounters within the map. To address this, I could include more events that occur such as secret doors opening to reveal an enemy ambush or perhaps the map layout changing.
+* **Geometry** - There were a few geometry issues. That can be fixed up by cleaning up the offending brushes.
+*** Other Suggestions** - There was an important aspect of the map that the player can use to pass through a part of the level easily. They were able to use the rocket jump to go over a maze. This can be fixed by increasing the height of the hedges.
