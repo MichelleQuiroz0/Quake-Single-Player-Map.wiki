@@ -17,6 +17,7 @@ Lighting was done to add enough for the player to view the textures and architec
 
 ## **Techniques Used**
 **Textures:** In order to make the textures work well, I would select individual faces and position them to match with the position of the brushes and geometry. 
+
 **Lighting:** For lights, I incorporated color in certain areas, such as glass stained windows or in the chapel where the golden key is. This is to highlight the colors of the textures there and add to the mood.
 
 # In-Game Shots
