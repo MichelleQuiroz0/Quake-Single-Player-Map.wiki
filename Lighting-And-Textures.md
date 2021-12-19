@@ -43,3 +43,4 @@ Lighting was done to add enough for the player to view the textures and architec
 * This is the Chapel, the last area on the map. There is a bright light in the middle of the church pews to highlight the path forward as well as to show the rest of the room and how to navigate through it since the player will need it to outmaneuver powerful enemies nearby.
 
 ## Texture Decisions:
+* Since this will serve as the chapel, I believed it should have the most intricate designed textures as a part of its look. So I combined various textures. For the altar, I used a gold and orange-like texture that creates an effect of little speckles of glowing gold. This color choice was to go hand in hand with the golden key's aesthetic.
