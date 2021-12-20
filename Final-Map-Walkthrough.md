@@ -1,7 +1,7 @@
 # Overview
-The Sacrilege Temple map has been finalized. The map BSP and latest release are open to the public within the home repository page.
+The Sacrilege Temple map has been reiterated and finalized. The map BSP and latest release are open to the public within the home repository page of this Github.
 
-If you would like to see the Temple's content before playing, check out the video below. I'll play through the level myself and explain my design decisions. Otherwise, if you would like to go ahead and play right away, click on the link below and you'll be taken to the latest release:
+If you would like to see the Temple's content before playing, check out the video below. I'll play through the level myself and showcase its layout and encounters. Otherwise, if you would like to go ahead and play right away, click on the link below and you'll be taken to the latest release:
 
 
 
