@@ -6,4 +6,4 @@ Some of the challenges I would face included some of the entity triggers. Such a
 # Gameplay Walkthrough
 Here I go through the grey box that is now populated with enemy encounters and pickups. I explain how things are placed and what is happening in the level.
 
-https://yt-embed.herokuapp.com/embed?v=Tx29df-pH9Y
+[![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=Tx29df-pH9Y)](https://www.youtube.com/watch?v=Tx29df-pH9Y)
