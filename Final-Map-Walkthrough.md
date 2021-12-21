@@ -3,7 +3,7 @@ The Sacrilege Temple map has been reiterated and finalized. The map BSP and late
 
 If you would like to see the Temple's content before playing, check out the video below. I'll play through the level myself and showcase its layout and encounters. Otherwise, if you would like to go ahead and play right away, click on the link below and you'll be taken to the latest release:
 
-https://github.com/MichelleQuiroz0/Quake-Single-Player-Map/releases/tag/v1.0.0
+https://github.com/MichelleQuiroz0/Quake-Single-Player-Map/releases
 
 # Walkthrough
 
