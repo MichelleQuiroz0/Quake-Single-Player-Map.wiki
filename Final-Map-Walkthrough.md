@@ -9,4 +9,4 @@ https://github.com/MichelleQuiroz0/Quake-Single-Player-Map/releases
 
 This is a video walkthrough of the Sacrilege Temple. I'll be playing the map and explaining what's occurring in each room. At the same time, I'll be showing you how to complete it within the Quake Engine.
 
-https://youtu.be/busvIRkZHoA
+[![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=busvIRkZHoA)](https://www.youtube.com/watch?v=busvIRkZHoA)
