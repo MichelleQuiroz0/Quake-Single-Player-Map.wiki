@@ -1,1 +1,1 @@
-Welcome to the Sacrilge Temple wiki!
+Welcome to the Sacrilege Temple wiki!
