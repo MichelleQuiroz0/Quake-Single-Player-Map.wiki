@@ -1,1 +1,1 @@
-Welcome to the Quake-Single-Player-Map wiki!
+Welcome to the Sacrilge Temple wiki!
